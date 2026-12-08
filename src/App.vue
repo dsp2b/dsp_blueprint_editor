@@ -181,9 +181,6 @@ session.onOpened(parsed => {
     bpStr.value = session.input.value.trim();
     codeExpired.value = false;
     openCount.value++;
-    gtag('event', 'bp_parse', {
-        'bp_length': bpStr.value.length,
-    })
 });
 
 /** 用户自己打开的蓝图（粘贴、文件、最近）：成功后不再属于 dsp2b */
